@@ -1,0 +1,5 @@
+rsync: link_stat "/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/DNA_RNA/220815_DNARNA/outfiles/refFlat.txt" failed: No such file or directory (2)
+rsync error: some files/attrs were not transferred (see previous errors) (code 23) at main.c(1179) [sender=3.1.2]
+cat: seed.csv: No such file or directory
+sbatch: unrecognized option '--mem-per-task=30G'
+Try "sbatch --help" for more information

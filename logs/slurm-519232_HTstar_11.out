@@ -1,0 +1,30 @@
+Version 0.1
+START: Fri Nov 11 14:56:35 PST 2022
+DATA_DIRECTORY ----> /scratch/users/sschulz/DNARNA
+RESULT_DIRECTORY --> /scratch/users/sschulz/DNARNA
+SEEDFILE ----------> seed.csv
+JOBINDEX ----------> 11
+READ1 = RNA_Landau_PlateC_HEL_7B_S2_L001_R1_001
+Prefix = RNA_Landau_PlateC_HEL_7B
+Fri Nov 11 14:56:36 PST 2022
+Fri Nov 11 14:56:37 PST 2022
+copying data over to Scratch
+Fri Nov 11 14:56:37 PST 2022
+copying complete
+### Aligning fastqs - RNA data specified ###
+Nov 11 14:56:38 ..... started STAR run
+Nov 11 14:56:38 ..... loading genome
+Fri Nov 11 14:58:26 PST 2022
+STAR finished aligning
+Fri Nov 11 14:58:26 PST 2022
+indexing bam
+indexing done
+Fri Nov 11 14:58:26 PST 2022
+Fri Nov 11 14:58:26 PST 2022
+starting HTSeq
+STAR Finished HTSeq
+Fri Nov 11 14:58:27 PST 2022
+cleaning up
+Fri Nov 11 14:58:27 PST 2022
+done
+Fri Nov 11 14:58:30 PST 2022

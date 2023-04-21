@@ -1,0 +1,211 @@
+100000 GFF lines processed.
+200000 GFF lines processed.
+300000 GFF lines processed.
+400000 GFF lines processed.
+500000 GFF lines processed.
+600000 GFF lines processed.
+700000 GFF lines processed.
+800000 GFF lines processed.
+900000 GFF lines processed.
+1000000 GFF lines processed.
+1100000 GFF lines processed.
+1200000 GFF lines processed.
+1300000 GFF lines processed.
+1400000 GFF lines processed.
+1500000 GFF lines processed.
+1600000 GFF lines processed.
+1700000 GFF lines processed.
+1800000 GFF lines processed.
+1900000 GFF lines processed.
+2000000 GFF lines processed.
+2100000 GFF lines processed.
+2200000 GFF lines processed.
+2300000 GFF lines processed.
+2400000 GFF lines processed.
+2500000 GFF lines processed.
+2600000 GFF lines processed.
+2700000 GFF lines processed.
+2800000 GFF lines processed.
+2900000 GFF lines processed.
+3000000 GFF lines processed.
+3100000 GFF lines processed.
+3200000 GFF lines processed.
+3241002 GFF lines processed.
+100000 alignment record pairs processed.
+200000 alignment record pairs processed.
+300000 alignment record pairs processed.
+305116 alignment record pairs processed.
+[Mon Nov 14 09:48:02 PST 2022] picard.analysis.CollectRnaSeqMetrics REF_FLAT=/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/refFlat.txt RIBOSOMAL_INTERVALS=/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/ribosomal.interval_list STRAND_SPECIFICITY=NONE INPUT=RNA_Landau_PlateD_HCT_7A.Aligned.sortedByCoord.out.bam OUTPUT=RNA_Landau_PlateD_HCT_7A.RNA_Metrics    MINIMUM_LENGTH=500 RRNA_FRAGMENT_PERCENTAGE=0.8 METRIC_ACCUMULATION_LEVEL=[ALL_READS] ASSUME_SORTED=true STOP_AFTER=0 VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false GA4GH_CLIENT_SECRETS=client_secrets.json
+[Mon Nov 14 09:48:02 PST 2022] Executing as sschulz@sh02-10n07.int on Linux 3.10.0-1160.76.1.el7.x86_64 amd64; Java HotSpot(TM) 64-Bit Server VM 1.8.0_131-b11; Picard version: 2.8.1-SNAPSHOT
+INFO	2022-11-14 09:48:04	CollectRnaSeqMetrics	Loaded 26486 genes.
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:146967-147077	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:149482-149603	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:151721-151842	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:153962-154083	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:156201-156322	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:158440-158561	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:160687-160808	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:162924-163045	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:165162-165283	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:167403-167524	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:169643-169764	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:171881-172002	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:174124-174245	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:176365-176486	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:178606-178727	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:180847-180968	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:183086-183207	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:185324-185445	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:187564-187686	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:189803-189924	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:192034-192155	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:194267-194388	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:196502-196623	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:198734-198855	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:200963-201084	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:203195-203316	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:205434-205555	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:207676-207797	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:209919-210040	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:212162-212283	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:214404-214525	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:216643-216764	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:218884-219005	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:221124-221245	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:223366-223487	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:225237-225359	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr2_KZ208908v1_alt:46313-46410	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr3_KN538364v1_fix:366631-366720	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr4_KQ983257v1_fix:107729-107849	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr4_KQ983257v1_fix:110290-110411	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr4_KQ983258v1_alt:107729-107849	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr4_KQ983258v1_alt:110290-110411	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr4_KV766193v1_alt:356812-356876	+	LSU-rRNA_Hsa
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr7_KZ208912v1_fix:73384-73497	+	LSU-rRNA_Hsa
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr8_KV880766v1_fix:110320-110407	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr8_KV880767v1_fix:204726-205061	+	LSU-rRNA_Hsa
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:826862-826952	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:1254792-1254843	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:2660516-2660629	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:3472148-3472218	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:4520508-4520577	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:5516349-5516439	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr11_KZ559109v1_fix:236658-236768	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr12_KN538369v1_fix:306963-307004	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr12_KZ208918v1_alt:93059-93100	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr12_KZ559112v1_alt:126779-127043	-	LSU-rRNA_Hsa
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr12_KZ559112v1_alt:127229-127334	-	LSU-rRNA_Hsa
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr14_KZ208920v1_fix:459580-459702	+	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr16_KZ559113v1_fix:165599-165649	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr18_KQ090028v1_fix:222218-222261	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr22_KN196486v1_alt:19794-19846	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr22_KN196486v1_alt:33504-33556	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:27817-27869	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:41527-41579	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:55235-55287	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr22_KQ759761v1_alt:11969-12021	-	5S
+WARNING	2022-11-14 09:48:04	IntervalList	Ignoring interval for unknown reference: chr22_KQ759761v1_alt:25638-25690	-	5S
+INFO	2022-11-14 09:48:13	SinglePassSamProgram	Processed     1,000,000 records.  Elapsed time: 00:00:09s.  Time for last 1,000,000:    9s.  Last read position: */*
+[Mon Nov 14 09:48:14 PST 2022] picard.analysis.CollectRnaSeqMetrics done. Elapsed time: 0.20 minutes.
+Runtime.totalMemory()=3670540288
+head: cannot open ‘BioSkryb_RNA_sc6.counts’ for reading: No such file or directory
+cp: ‘DNA_Landau_PlateC_HEL_7A_S13.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7A_S13.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7A_S13.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7A_S13.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7B_S14.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7B_S14.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7B_S14.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7B_S14.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7C_S15.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7C_S15.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7C_S15.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7C_S15.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7D_S16.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7D_S16.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7D_S16.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7D_S16.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7E_S17.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7E_S17.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7E_S17.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7E_S17.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7F_S18.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7F_S18.bam’ are the same file
+cp: ‘DNA_Landau_PlateC_HEL_7F_S18.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateC_HEL_7F_S18.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7A_S19.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7A_S19.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7A_S19.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7A_S19.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7B_S20.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7B_S20.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7B_S20.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7B_S20.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7C_S21.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7C_S21.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7C_S21.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7C_S21.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7D_S22.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7D_S22.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7D_S22.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7D_S22.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7E_S23.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7E_S23.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7E_S23.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7E_S23.bqsr.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7F_S24.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7F_S24.bam’ are the same file
+cp: ‘DNA_Landau_PlateD_HCT_7F_S24.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/DNA_Landau_PlateD_HCT_7F_S24.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7A.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7A.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7A_S1.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7A_S1.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7A_S1.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7A_S1.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7B.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7B.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7B_S2.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7B_S2.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7B_S2.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7B_S2.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7C.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7C.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7C_S3.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7C_S3.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7C_S3.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7C_S3.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7D.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7D.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7D_S4.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7D_S4.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7D_S4.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7D_S4.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7E.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7E.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7E_S5.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7E_S5.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7E_S5.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7E_S5.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7F.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7F.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7F_S6.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7F_S6.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7F_S6.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7F_S6.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7A.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7A.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7A_S7.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7A_S7.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7A_S7.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7A_S7.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7B.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7B.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7B_S8.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7B_S8.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7B_S8.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7B_S8.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7C.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7C.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7C_S9.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7C_S9.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7C_S9.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7C_S9.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7D.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7D.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7D_S10.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7D_S10.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7D_S10.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7D_S10.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7E.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7E.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7E_S11.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7E_S11.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7E_S11.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7E_S11.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7F.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7F.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7F_S12.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7F_S12.bam’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7F_S12.bqsr.bam’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7F_S12.bqsr.bam’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7A.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7A.counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7A.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7A.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7B.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7B.counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7B.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7B.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7C.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7C.counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7C.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7C.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7D.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7D.counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7D.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7D.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7E.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7E.counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7E.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7E.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7F.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7F.counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7F.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7F.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7A.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7A.counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7A.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7A.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7B.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7B.counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7B.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7B.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7C.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7C.counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7C.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7C.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7D.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7D.counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7D.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7D.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7E.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7E.counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7E.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7E.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7F.counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7F.counts’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7F.total_counts’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7F.total_counts’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7A.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7A.genes’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7B.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7B.genes’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7C.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7C.genes’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7D.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7D.genes’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7E.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7E.genes’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7F.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7F.genes’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7A.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7A.genes’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7B.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7B.genes’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7C.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7C.genes’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7D.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7D.genes’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7E.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7E.genes’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7F.genes’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7F.genes’ are the same file
+cp: ‘RNA_Landau_PlateC_HEL_7E.RNA_Metrics’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateC_HEL_7E.RNA_Metrics’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7A.RNA_Metrics’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7A.RNA_Metrics’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7C.RNA_Metrics’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7C.RNA_Metrics’ are the same file
+cp: ‘RNA_Landau_PlateD_HCT_7D.RNA_Metrics’ and ‘/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS/RNA_Landau_PlateD_HCT_7D.RNA_Metrics’ are the same file

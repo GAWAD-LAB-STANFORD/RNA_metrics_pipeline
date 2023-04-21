@@ -1,0 +1,56 @@
+head: cannot open ‘RNA_Landau_PlateC_HEL_7D_S4_L001_R1_001.fastq.gz’ for reading: No such file or directory
+head: cannot open ‘RNA_Landau_PlateC_HEL_7D_S4_L001_R2_001.fastq.gz’ for reading: No such file or directory
+
+gzip: RNA_Landau_PlateC_HEL_7D_S4_L001_R1_001.sub.fastq.gz: unexpected end of file
+
+gzip: RNA_Landau_PlateC_HEL_7D_S4_L001_R2_001.sub.fastq.gz: unexpected end of file
+/var/spool/slurmd/job526372/slurm_script: line 70: 154844 Killed                  STAR --genomeDir $STAR_INDEX --readFilesIn ${READ1_FASTQ}.sub.fastq.gz ${READ2_FASTQ}.sub.fastq.gz --readFilesCommand zcat --runThreadN 2 --outFileNamePrefix $PREFIX. --outSAMtype BAM SortedByCoordinate --outSAMunmapped Within --outSAMattributes Standard
+samtools index: "RNA_Landau_PlateC_HEL_7D.Aligned.sortedByCoord.out.bam" is in a format that cannot be usefully indexed
+Traceback (most recent call last):
+  File "/home/users/sschulz/.local/bin/htseq-count", line 5, in <module>
+    HTSeq.scripts.count.main()
+  File "/home/users/sschulz/.local/lib/python3.9/site-packages/HTSeq/scripts/count.py", line 473, in main
+    args = _parse_sanitize_cmdline_arguments()
+  File "/home/users/sschulz/.local/lib/python3.9/site-packages/HTSeq/scripts/count.py", line 465, in _parse_sanitize_cmdline_arguments
+    _check_sam_files(args.samfilenames)
+  File "/home/users/sschulz/.local/lib/python3.9/site-packages/HTSeq/scripts/count.py", line 158, in _check_sam_files
+    with pysam.AlignmentFile(sam_filename, "r") as sf:
+  File "pysam/libcalignmentfile.pyx", line 751, in pysam.libcalignmentfile.AlignmentFile.__cinit__
+  File "pysam/libcalignmentfile.pyx", line 956, in pysam.libcalignmentfile.AlignmentFile._open
+ValueError: file does not contain alignment data
+[Fri Nov 11 16:06:03 PST 2022] picard.analysis.CollectRnaSeqMetrics REF_FLAT=/scratch/users/sschulz/DNARNA/refFlat.txt RIBOSOMAL_INTERVALS=/scratch/users/sschulz/DNARNA/ribosomal.interval_list STRAND_SPECIFICITY=NONE INPUT=RNA_Landau_PlateC_HEL_7D.Aligned.sortedByCoord.out.bam OUTPUT=RNA_Landau_PlateC_HEL_7D.RNA_Metrics    MINIMUM_LENGTH=500 RRNA_FRAGMENT_PERCENTAGE=0.8 METRIC_ACCUMULATION_LEVEL=[ALL_READS] ASSUME_SORTED=true STOP_AFTER=0 VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false GA4GH_CLIENT_SECRETS=client_secrets.json
+[Fri Nov 11 16:06:03 PST 2022] Executing as sschulz@sh02-10n05.int on Linux 3.10.0-1160.76.1.el7.x86_64 amd64; Java HotSpot(TM) 64-Bit Server VM 1.8.0_131-b11; Picard version: 2.8.1-SNAPSHOT
+WARNING	2022-11-11 16:06:03	SinglePassSamProgram	File reports sort order 'unsorted', assuming it's coordinate sorted anyway.
+[Fri Nov 11 16:06:03 PST 2022] picard.analysis.CollectRnaSeqMetrics done. Elapsed time: 0.00 minutes.
+Runtime.totalMemory()=2075918336
+To get help, see http://broadinstitute.github.io/picard/index.html#GettingHelp
+Exception in thread "main" htsjdk.samtools.SAMException: Error opening file: /scratch/users/sschulz/DNARNA/refFlat.txt
+	at htsjdk.samtools.util.IOUtil.openFileForReading(IOUtil.java:523)
+	at htsjdk.samtools.util.IOUtil.openFileForReading(IOUtil.java:502)
+	at picard.util.BasicInputParser.filesToInputStreams(BasicInputParser.java:172)
+	at picard.util.BasicInputParser.<init>(BasicInputParser.java:78)
+	at picard.util.TabbedInputParser.<init>(TabbedInputParser.java:51)
+	at picard.util.TabbedTextFileWithHeaderParser.<init>(TabbedTextFileWithHeaderParser.java:125)
+	at picard.annotation.RefFlatReader.load(RefFlatReader.java:73)
+	at picard.annotation.RefFlatReader.load(RefFlatReader.java:66)
+	at picard.annotation.GeneAnnotationReader.loadRefFlat(GeneAnnotationReader.java:37)
+	at picard.analysis.CollectRnaSeqMetrics.setup(CollectRnaSeqMetrics.java:142)
+	at picard.analysis.SinglePassSamProgram.makeItSo(SinglePassSamProgram.java:122)
+	at picard.analysis.SinglePassSamProgram.doWork(SinglePassSamProgram.java:77)
+	at picard.cmdline.CommandLineProgram.instanceMain(CommandLineProgram.java:208)
+	at picard.cmdline.PicardCommandLine.instanceMain(PicardCommandLine.java:95)
+	at picard.cmdline.PicardCommandLine.main(PicardCommandLine.java:105)
+Caused by: java.nio.file.NoSuchFileException: /scratch/users/sschulz/DNARNA/refFlat.txt
+	at sun.nio.fs.UnixException.translateToIOException(UnixException.java:86)
+	at sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:102)
+	at sun.nio.fs.UnixException.rethrowAsIOException(UnixException.java:107)
+	at sun.nio.fs.UnixFileSystemProvider.newByteChannel(UnixFileSystemProvider.java:214)
+	at java.nio.file.Files.newByteChannel(Files.java:361)
+	at java.nio.file.Files.newByteChannel(Files.java:407)
+	at java.nio.file.spi.FileSystemProvider.newInputStream(FileSystemProvider.java:384)
+	at java.nio.file.Files.newInputStream(Files.java:152)
+	at htsjdk.samtools.util.IOUtil.openFileForReading(IOUtil.java:519)
+	... 14 more
+head: cannot open ‘BioSkryb_RNA_sc6.counts’ for reading: No such file or directory
+cp: cannot stat ‘*Metrics’: No such file or directory
+slurmstepd: error: Detected 1 oom-kill event(s) in StepId=526372.batch. Some of your processes may have been killed by the cgroup out-of-memory handler.

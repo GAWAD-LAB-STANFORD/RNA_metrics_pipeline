@@ -1,0 +1,27 @@
+Version 0.1
+START: Fri Nov 11 16:05:26 PST 2022
+DATA_DIRECTORY ----> /scratch/users/sschulz/DNARNA
+RESULT_DIRECTORY --> /scratch/users/sschulz/DNARNA
+SEEDFILE ----------> seed.csv
+JOBINDEX ----------> 1
+READ1 = RNA_Landau_PlateD_HCT_7A_S7_L001_R1_001
+Prefix = RNA_Landau_PlateD_HCT_7A
+Fri Nov 11 16:05:26 PST 2022
+/home/users/sschulz
+### Aligning fastqs - RNA data specified ###
+Nov 11 16:05:27 ..... started STAR run
+Nov 11 16:05:27 ..... loading genome
+Fri Nov 11 16:05:54 PST 2022
+STAR finished aligning
+Fri Nov 11 16:05:54 PST 2022
+indexing bam
+indexing done
+Fri Nov 11 16:05:54 PST 2022
+Fri Nov 11 16:05:54 PST 2022
+starting HTSeq
+STAR Finished HTSeq
+Fri Nov 11 16:05:54 PST 2022
+cleaning up
+Fri Nov 11 16:05:54 PST 2022
+done
+Fri Nov 11 16:05:55 PST 2022

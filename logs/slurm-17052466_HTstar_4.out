@@ -1,0 +1,32 @@
+Version 0.1
+START: Thu Apr 20 11:37:35 PDT 2023
+DATA_DIRECTORY ----> /oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ
+RESULT_DIRECTORY --> /oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/042023_shawn_test
+SEEDFILE ----------> /oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/seed.csv
+JOBINDEX ----------> 4
+READ1 = 230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_L001_R1_001
+Prefix = 230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_
+Thu Apr 20 11:37:35 PDT 2023
+/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ
+### Aligning fastqs - RNA data specified ###
+Apr 20 11:37:38 ..... started STAR run
+Apr 20 11:37:39 ..... loading genome
+Apr 20 11:38:28 ..... started mapping
+Apr 20 11:39:35 ..... started sorting BAM
+Apr 20 11:39:39 ..... finished successfully
+Thu Apr 20 11:39:39 PDT 2023
+STAR finished aligning
+Thu Apr 20 11:39:39 PDT 2023
+indexing bam
+indexing done
+Thu Apr 20 11:39:41 PDT 2023
+Thu Apr 20 11:39:41 PDT 2023
+starting HTSeq
+STAR Finished HTSeq
+Thu Apr 20 11:42:33 PDT 2023
+cleaning up
+Thu Apr 20 11:42:33 PDT 2023
+csv_names is:
+[]
+done
+Thu Apr 20 11:42:36 PDT 2023

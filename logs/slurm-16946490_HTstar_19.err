@@ -1,0 +1,218 @@
+mkdir: missing operand
+Try 'mkdir --help' for more information.
+head: cannot open ‘230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_L001_R1_001.fastq.gz’ for reading: No such file or directory
+head: cannot open ‘230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_L001_R2_001.fastq.gz’ for reading: No such file or directory
+
+gzip: 230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_L001_R1_001.sub.fastq.gz: unexpected end of file
+
+gzip: 230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_L001_R2_001.sub.fastq.gz: unexpected end of file
+samtools index: "230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.Aligned.sortedByCoord.out.bam" is in a format that cannot be usefully indexed
+Traceback (most recent call last):
+  File "/home/groups/cgawad/conda_for_pf_notebook/miniconda3_for_pf/bin/htseq-count", line 5, in <module>
+    HTSeq.scripts.count.main()
+  File "/home/groups/cgawad/conda_for_pf_notebook/miniconda3_for_pf/lib/python3.10/site-packages/HTSeq/scripts/count.py", line 473, in main
+    args = _parse_sanitize_cmdline_arguments()
+  File "/home/groups/cgawad/conda_for_pf_notebook/miniconda3_for_pf/lib/python3.10/site-packages/HTSeq/scripts/count.py", line 465, in _parse_sanitize_cmdline_arguments
+    _check_sam_files(args.samfilenames)
+  File "/home/groups/cgawad/conda_for_pf_notebook/miniconda3_for_pf/lib/python3.10/site-packages/HTSeq/scripts/count.py", line 158, in _check_sam_files
+    with pysam.AlignmentFile(sam_filename, "r") as sf:
+  File "pysam/libcalignmentfile.pyx", line 747, in pysam.libcalignmentfile.AlignmentFile.__cinit__
+  File "pysam/libcalignmentfile.pyx", line 952, in pysam.libcalignmentfile.AlignmentFile._open
+ValueError: file does not contain alignment data
+
+gzip: /oak/stanford/groups/cgawad/Reference_Files/GATK_Resource_Bundle_hg38/gencode.v39.annotation.gtf: not in gzip format
+[Wed Apr 19 16:45:06 PDT 2023] picard.analysis.CollectRnaSeqMetrics REF_FLAT=/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/refFlat.txt RIBOSOMAL_INTERVALS=/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/ribosomal.interval_list STRAND_SPECIFICITY=NONE INPUT=230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.Aligned.sortedByCoord.out.bam OUTPUT=230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.RNA_Metrics    MINIMUM_LENGTH=500 RRNA_FRAGMENT_PERCENTAGE=0.8 METRIC_ACCUMULATION_LEVEL=[ALL_READS] ASSUME_SORTED=true STOP_AFTER=0 VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false GA4GH_CLIENT_SECRETS=client_secrets.json
+[Wed Apr 19 16:45:06 PDT 2023] Executing as sschulz@sh02-10n07.int on Linux 3.10.0-1160.88.1.el7.x86_64 amd64; Java HotSpot(TM) 64-Bit Server VM 1.8.0_131-b11; Picard version: 2.8.1-SNAPSHOT
+WARNING	2023-04-19 16:45:06	SinglePassSamProgram	File reports sort order 'unsorted', assuming it's coordinate sorted anyway.
+INFO	2023-04-19 16:45:06	CollectRnaSeqMetrics	Loaded 0 genes.
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:146967-147077	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:149482-149603	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:151721-151842	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:153962-154083	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:156201-156322	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:158440-158561	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:160687-160808	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:162924-163045	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:165162-165283	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:167403-167524	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:169643-169764	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:171881-172002	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:174124-174245	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:176365-176486	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:178606-178727	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:180847-180968	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:183086-183207	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:185324-185445	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:187564-187686	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:189803-189924	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:192034-192155	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:194267-194388	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:196502-196623	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:198734-198855	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:200963-201084	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:203195-203316	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:205434-205555	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:207676-207797	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:209919-210040	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:212162-212283	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:214404-214525	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:216643-216764	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:218884-219005	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:221124-221245	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:223366-223487	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:225237-225359	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr2_KZ208908v1_alt:46313-46410	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr3_KN538364v1_fix:366631-366720	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr4_KQ983257v1_fix:107729-107849	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr4_KQ983257v1_fix:110290-110411	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr4_KQ983258v1_alt:107729-107849	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr4_KQ983258v1_alt:110290-110411	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr4_KV766193v1_alt:356812-356876	+	LSU-rRNA_Hsa
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr7_KZ208912v1_fix:73384-73497	+	LSU-rRNA_Hsa
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr8_KV880766v1_fix:110320-110407	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr8_KV880767v1_fix:204726-205061	+	LSU-rRNA_Hsa
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:826862-826952	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:1254792-1254843	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:2660516-2660629	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:3472148-3472218	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:4520508-4520577	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:5516349-5516439	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr11_KZ559109v1_fix:236658-236768	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr12_KN538369v1_fix:306963-307004	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr12_KZ208918v1_alt:93059-93100	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr12_KZ559112v1_alt:126779-127043	-	LSU-rRNA_Hsa
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr12_KZ559112v1_alt:127229-127334	-	LSU-rRNA_Hsa
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr14_KZ208920v1_fix:459580-459702	+	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr16_KZ559113v1_fix:165599-165649	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr18_KQ090028v1_fix:222218-222261	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr22_KN196486v1_alt:19794-19846	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr22_KN196486v1_alt:33504-33556	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:27817-27869	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:41527-41579	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:55235-55287	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr22_KQ759761v1_alt:11969-12021	-	5S
+WARNING	2023-04-19 16:45:06	IntervalList	Ignoring interval for unknown reference: chr22_KQ759761v1_alt:25638-25690	-	5S
+[Wed Apr 19 16:45:06 PDT 2023] picard.analysis.CollectRnaSeqMetrics done. Elapsed time: 0.01 minutes.
+Runtime.totalMemory()=2058354688
+To get help, see http://broadinstitute.github.io/picard/index.html#GettingHelp
+Exception in thread "main" picard.PicardException: Sequence dictionaries differ in /oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.Aligned.sortedByCoord.out.bam and /oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/ribosomal.interval_list
+	at picard.analysis.directed.RnaSeqMetricsCollector.makeOverlapDetector(RnaSeqMetricsCollector.java:76)
+	at picard.analysis.CollectRnaSeqMetrics.setup(CollectRnaSeqMetrics.java:146)
+	at picard.analysis.SinglePassSamProgram.makeItSo(SinglePassSamProgram.java:122)
+	at picard.analysis.SinglePassSamProgram.doWork(SinglePassSamProgram.java:77)
+	at picard.cmdline.CommandLineProgram.instanceMain(CommandLineProgram.java:208)
+	at picard.cmdline.PicardCommandLine.instanceMain(PicardCommandLine.java:95)
+	at picard.cmdline.PicardCommandLine.main(PicardCommandLine.java:105)
+Caused by: htsjdk.samtools.util.SequenceUtil$SequenceListsDifferException: Sequence dictionaries are not the same size (0, 3366)
+	at htsjdk.samtools.util.SequenceUtil.assertSequenceListsEqual(SequenceUtil.java:188)
+	at htsjdk.samtools.util.SequenceUtil.assertSequenceDictionariesEqual(SequenceUtil.java:271)
+	at htsjdk.samtools.util.SequenceUtil.assertSequenceDictionariesEqual(SequenceUtil.java:257)
+	at picard.analysis.directed.RnaSeqMetricsCollector.makeOverlapDetector(RnaSeqMetricsCollector.java:74)
+	... 6 more
+Traceback (most recent call last):
+  File "/oak/stanford/groups/cgawad/Scripts/RNA_Metrics_Pipeline_Shawn/rna_metrics_merger.py", line 70, in <module>
+    df = pd.concat(df_dict)
+  File "/share/software/user/open/py-pandas/1.3.1_py39/lib/python3.9/site-packages/pandas/util/_decorators.py", line 311, in wrapper
+    return func(*args, **kwargs)
+  File "/share/software/user/open/py-pandas/1.3.1_py39/lib/python3.9/site-packages/pandas/core/reshape/concat.py", line 294, in concat
+    op = _Concatenator(
+  File "/share/software/user/open/py-pandas/1.3.1_py39/lib/python3.9/site-packages/pandas/core/reshape/concat.py", line 351, in __init__
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_A7_S47_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_A7_S47_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_B7_S48_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_B7_S48_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_D7_S50_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_D7_S50_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_H7_S54_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_H7_S54_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_D29_bulk_cDNA_S39_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_D29_bulk_cDNA_S39_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_A1_S1_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_A1_S1_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_A5_S31_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_A5_S31_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B1_S2_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B1_S2_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B3_S17_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B3_S17_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C1_S3_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C1_S3_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C4_S26_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C4_S26_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C6_S41_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C6_S41_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_D2_S11_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_D2_S11_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E3_S20_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E3_S20_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E4_S27_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E4_S27_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E6_S43_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E6_S43_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_F1_S5_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_F1_S5_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G1_S6_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G1_S6_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G2_S14_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G2_S14_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G3_S22_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G3_S22_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G4_S29_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G4_S29_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_H5_S38_.Aligned.sortedByCoord.out.bam’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_H5_S38_.Aligned.sortedByCoord.out.bam’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_A7_S47_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_A7_S47_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_A7_S47_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_A7_S47_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_B7_S48_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_B7_S48_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_B7_S48_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_B7_S48_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_D7_S50_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_D7_S50_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_D7_S50_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_D7_S50_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_H7_S54_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_H7_S54_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_H7_S54_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_H7_S54_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_D29_bulk_cDNA_S39_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_D29_bulk_cDNA_S39_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_D29_bulk_cDNA_S39_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_D29_bulk_cDNA_S39_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_A1_S1_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_A1_S1_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_A1_S1_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_A1_S1_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_A5_S31_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_A5_S31_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_A5_S31_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_A5_S31_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B1_S2_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B1_S2_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B1_S2_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B1_S2_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B3_S17_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B3_S17_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B3_S17_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B3_S17_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C1_S3_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C1_S3_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C1_S3_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C1_S3_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C4_S26_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C4_S26_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C4_S26_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C4_S26_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C6_S41_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C6_S41_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C6_S41_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C6_S41_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_D2_S11_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_D2_S11_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_D2_S11_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_D2_S11_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E3_S20_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E3_S20_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E3_S20_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E3_S20_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E4_S27_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E4_S27_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E4_S27_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E4_S27_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E6_S43_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E6_S43_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E6_S43_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E6_S43_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_F1_S5_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_F1_S5_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_F1_S5_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_F1_S5_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G1_S6_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G1_S6_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G1_S6_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G1_S6_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G2_S14_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G2_S14_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G2_S14_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G2_S14_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G3_S22_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G3_S22_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G3_S22_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G3_S22_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G4_S29_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G4_S29_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G4_S29_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G4_S29_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_H5_S38_.counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_H5_S38_.counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_H5_S38_.total_counts’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_H5_S38_.total_counts’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_A7_S47_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_A7_S47_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_B7_S48_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_B7_S48_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_D7_S50_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_D7_S50_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_30bulk_cDNA_H7_S54_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_30bulk_cDNA_H7_S54_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_D29_bulk_cDNA_S39_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_D29_bulk_cDNA_S39_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_A1_S1_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_A1_S1_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_A5_S31_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_A5_S31_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B1_S2_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B1_S2_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B3_S17_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B3_S17_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_B6_S40_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C1_S3_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C1_S3_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C4_S26_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C4_S26_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C5_S33_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_C6_S41_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_C6_S41_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_D2_S11_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_D2_S11_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E3_S20_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E3_S20_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E4_S27_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E4_S27_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_E6_S43_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_E6_S43_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_F1_S5_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_F1_S5_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G1_S6_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G1_S6_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G2_S14_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G2_S14_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G3_S22_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G3_S22_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_G4_S29_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_G4_S29_.genes’ are the same file
+cp: ‘230407_CCT5007_Pt13_D29_sc_cDNA_H5_S38_.genes’ and ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/041923_shawn_run/230407_CCT5007_Pt13_D29_sc_cDNA_H5_S38_.genes’ are the same file
+cp: cannot stat ‘*Metrics’: No such file or directory

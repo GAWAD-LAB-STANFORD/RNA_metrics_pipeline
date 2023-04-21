@@ -1,0 +1,25 @@
+Version 0.1
+START: Fri Nov 11 16:06:04 PST 2022
+DATA_DIRECTORY ----> /scratch/users/sschulz/DNARNA
+RESULT_DIRECTORY --> /scratch/users/sschulz/DNARNA
+SEEDFILE ----------> seed.csv
+JOBINDEX ----------> 11
+READ1 =
+Prefix =
+Fri Nov 11 16:06:04 PST 2022
+/home/users/sschulz
+### Aligning fastqs - RNA data specified ###
+Fri Nov 11 16:06:05 PST 2022
+STAR finished aligning
+Fri Nov 11 16:06:05 PST 2022
+indexing bam
+indexing done
+Fri Nov 11 16:06:05 PST 2022
+Fri Nov 11 16:06:05 PST 2022
+starting HTSeq
+STAR Finished HTSeq
+Fri Nov 11 16:06:06 PST 2022
+cleaning up
+Fri Nov 11 16:06:06 PST 2022
+done
+Fri Nov 11 16:06:16 PST 2022

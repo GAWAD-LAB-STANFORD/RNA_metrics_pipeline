@@ -1,0 +1,30 @@
+Version 0.1
+START: Mon Nov 14 09:41:53 PST 2022
+DATA_DIRECTORY ----> /oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS
+RESULT_DIRECTORY --> /oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS
+SEEDFILE ----------> seed.csv
+JOBINDEX ----------> 3
+READ1 = RNA_Landau_PlateC_HEL_7E_S5_L001_R1_001
+Prefix = RNA_Landau_PlateC_HEL_7E
+Mon Nov 14 09:41:53 PST 2022
+/oak/stanford/groups/cgawad/Wet_Lab_Tech_Development/221110_Landau_DNARNA_WGS
+### Aligning fastqs - RNA data specified ###
+Nov 14 09:41:58 ..... started STAR run
+Nov 14 09:41:58 ..... loading genome
+Nov 14 09:42:32 ..... started mapping
+Nov 14 09:43:23 ..... started sorting BAM
+Nov 14 09:43:26 ..... finished successfully
+Mon Nov 14 09:43:26 PST 2022
+STAR finished aligning
+Mon Nov 14 09:43:26 PST 2022
+indexing bam
+indexing done
+Mon Nov 14 09:43:28 PST 2022
+Mon Nov 14 09:43:28 PST 2022
+starting HTSeq
+STAR Finished HTSeq
+Mon Nov 14 09:47:21 PST 2022
+cleaning up
+Mon Nov 14 09:47:21 PST 2022
+done
+Mon Nov 14 09:47:32 PST 2022

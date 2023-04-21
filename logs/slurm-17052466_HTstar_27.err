@@ -1,0 +1,73 @@
+mkdir: missing operand
+Try 'mkdir --help' for more information.
+100000 GFF lines processed.
+200000 GFF lines processed.
+300000 GFF lines processed.
+400000 GFF lines processed.
+500000 GFF lines processed.
+600000 GFF lines processed.
+700000 GFF lines processed.
+800000 GFF lines processed.
+900000 GFF lines processed.
+1000000 GFF lines processed.
+1100000 GFF lines processed.
+1200000 GFF lines processed.
+1300000 GFF lines processed.
+1400000 GFF lines processed.
+1500000 GFF lines processed.
+1600000 GFF lines processed.
+1700000 GFF lines processed.
+1800000 GFF lines processed.
+1900000 GFF lines processed.
+2000000 GFF lines processed.
+2100000 GFF lines processed.
+2200000 GFF lines processed.
+2300000 GFF lines processed.
+2400000 GFF lines processed.
+2500000 GFF lines processed.
+2600000 GFF lines processed.
+2700000 GFF lines processed.
+2800000 GFF lines processed.
+2900000 GFF lines processed.
+3000000 GFF lines processed.
+3100000 GFF lines processed.
+3200000 GFF lines processed.
+3241002 GFF lines processed.
+100000 alignment record pairs processed.
+101313 alignment record pairs processed.
+
+gzip: /oak/stanford/groups/cgawad/Reference_Files/GATK_Resource_Bundle_hg38/gencode.v39.annotation.gtf: not in gzip format
+[Thu Apr 20 11:47:49 PDT 2023] picard.analysis.CollectRnaSeqMetrics REF_FLAT=/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/refFlat.txt RIBOSOMAL_INTERVALS=/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/ribosomal.interval_list STRAND_SPECIFICITY=NONE INPUT=230407_CCT5007_Pt13_D29_sc_cDNA_H6_S46_.Aligned.sortedByCoord.out.bam OUTPUT=230407_CCT5007_Pt13_D29_sc_cDNA_H6_S46_.RNA_Metrics    MINIMUM_LENGTH=500 RRNA_FRAGMENT_PERCENTAGE=0.8 METRIC_ACCUMULATION_LEVEL=[ALL_READS] ASSUME_SORTED=true STOP_AFTER=0 VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false GA4GH_CLIENT_SECRETS=client_secrets.json
+[Thu Apr 20 11:47:49 PDT 2023] Executing as sschulz@sh02-10n05.int on Linux 3.10.0-1160.80.1.el7.x86_64 amd64; Java HotSpot(TM) 64-Bit Server VM 1.8.0_131-b11; Picard version: 2.8.1-SNAPSHOT
+[Thu Apr 20 11:47:49 PDT 2023] picard.analysis.CollectRnaSeqMetrics done. Elapsed time: 0.00 minutes.
+Runtime.totalMemory()=2058354688
+To get help, see http://broadinstitute.github.io/picard/index.html#GettingHelp
+Exception in thread "main" picard.PicardException: No header line found in file /oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/refFlat.txt
+	at picard.util.TabbedTextFileWithHeaderParser.<init>(TabbedTextFileWithHeaderParser.java:127)
+	at picard.annotation.RefFlatReader.load(RefFlatReader.java:73)
+	at picard.annotation.RefFlatReader.load(RefFlatReader.java:66)
+	at picard.annotation.GeneAnnotationReader.loadRefFlat(GeneAnnotationReader.java:37)
+	at picard.analysis.CollectRnaSeqMetrics.setup(CollectRnaSeqMetrics.java:142)
+	at picard.analysis.SinglePassSamProgram.makeItSo(SinglePassSamProgram.java:122)
+	at picard.analysis.SinglePassSamProgram.doWork(SinglePassSamProgram.java:77)
+	at picard.cmdline.CommandLineProgram.instanceMain(CommandLineProgram.java:208)
+	at picard.cmdline.PicardCommandLine.instanceMain(PicardCommandLine.java:95)
+	at picard.cmdline.PicardCommandLine.main(PicardCommandLine.java:105)
+mv: target ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/230407_CCT5007_Pt13_D29_sc_cDNA_H6_S46_.Aligned.sortedByCoord.out.bam’ is not a directory
+mv: missing destination file operand after ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/*gene’
+Try 'mv --help' for more information.
+mv: missing destination file operand after ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/*count’
+Try 'mv --help' for more information.
+mv: missing destination file operand after ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/tsv’
+Try 'mv --help' for more information.
+mv: cannot stat ‘/oak/stanford/groups/cgawad/Illumina_Data/MiniSeq/230412_MN01236_0146_A000H57HK3/FASTQ/*list’: No such file or directory
+Traceback (most recent call last):
+  File "/oak/stanford/groups/cgawad/Scripts/RNA_Metrics_Pipeline_Shawn/rna_metrics_merger.py", line 70, in <module>
+    df = pd.concat(df_dict)
+  File "/share/software/user/open/py-pandas/1.3.1_py39/lib/python3.9/site-packages/pandas/util/_decorators.py", line 311, in wrapper
+    return func(*args, **kwargs)
+  File "/share/software/user/open/py-pandas/1.3.1_py39/lib/python3.9/site-packages/pandas/core/reshape/concat.py", line 294, in concat
+    op = _Concatenator(
+  File "/share/software/user/open/py-pandas/1.3.1_py39/lib/python3.9/site-packages/pandas/core/reshape/concat.py", line 351, in __init__
+    raise ValueError("No objects to concatenate")
+ValueError: No objects to concatenate

@@ -1,0 +1,105 @@
+/var/spool/slurmd/job519234/slurm_script: line 67: 132826 Killed                  STAR --genomeDir $STAR_INDEX --readFilesIn ${READ1_FASTQ}.sub.fastq.gz ${READ2_FASTQ}.sub.fastq.gz --readFilesCommand zcat --runThreadN 2 --outFileNamePrefix $PREFIX. --outSAMtype BAM SortedByCoordinate --outSAMunmapped Within --outSAMattributes Standard
+samtools index: "RNA_Landau_PlateC_HEL_7C.Aligned.sortedByCoord.out.bam" is in a format that cannot be usefully indexed
+Traceback (most recent call last):
+  File "/home/users/sschulz/.local/bin/htseq-count", line 5, in <module>
+    HTSeq.scripts.count.main()
+  File "/home/users/sschulz/.local/lib/python3.9/site-packages/HTSeq/scripts/count.py", line 473, in main
+    args = _parse_sanitize_cmdline_arguments()
+  File "/home/users/sschulz/.local/lib/python3.9/site-packages/HTSeq/scripts/count.py", line 465, in _parse_sanitize_cmdline_arguments
+    _check_sam_files(args.samfilenames)
+  File "/home/users/sschulz/.local/lib/python3.9/site-packages/HTSeq/scripts/count.py", line 158, in _check_sam_files
+    with pysam.AlignmentFile(sam_filename, "r") as sf:
+  File "pysam/libcalignmentfile.pyx", line 751, in pysam.libcalignmentfile.AlignmentFile.__cinit__
+  File "pysam/libcalignmentfile.pyx", line 956, in pysam.libcalignmentfile.AlignmentFile._open
+ValueError: file does not contain alignment data
+[Fri Nov 11 14:56:30 PST 2022] picard.analysis.CollectRnaSeqMetrics REF_FLAT=/scratch/users/sschulz/DNARNA/refFlat.txt RIBOSOMAL_INTERVALS=/scratch/users/sschulz/DNARNA/ribosomal.interval_list STRAND_SPECIFICITY=NONE INPUT=RNA_Landau_PlateC_HEL_7C.Aligned.sortedByCoord.out.bam OUTPUT=RNA_Landau_PlateC_HEL_7C.RNA_Metrics    MINIMUM_LENGTH=500 RRNA_FRAGMENT_PERCENTAGE=0.8 METRIC_ACCUMULATION_LEVEL=[ALL_READS] ASSUME_SORTED=true STOP_AFTER=0 VERBOSITY=INFO QUIET=false VALIDATION_STRINGENCY=STRICT COMPRESSION_LEVEL=5 MAX_RECORDS_IN_RAM=500000 CREATE_INDEX=false CREATE_MD5_FILE=false GA4GH_CLIENT_SECRETS=client_secrets.json
+[Fri Nov 11 14:56:30 PST 2022] Executing as sschulz@sh02-10n05.int on Linux 3.10.0-1160.76.1.el7.x86_64 amd64; Java HotSpot(TM) 64-Bit Server VM 1.8.0_131-b11; Picard version: 2.8.1-SNAPSHOT
+WARNING	2022-11-11 14:56:30	SinglePassSamProgram	File reports sort order 'unsorted', assuming it's coordinate sorted anyway.
+INFO	2022-11-11 14:56:31	CollectRnaSeqMetrics	Loaded 0 genes.
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:146967-147077	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:149482-149603	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:151721-151842	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:153962-154083	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:156201-156322	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:158440-158561	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:160687-160808	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:162924-163045	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:165162-165283	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:167403-167524	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:169643-169764	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:171881-172002	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:174124-174245	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:176365-176486	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:178606-178727	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:180847-180968	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:183086-183207	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:185324-185445	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:187564-187686	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:189803-189924	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:192034-192155	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:194267-194388	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:196502-196623	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:198734-198855	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:200963-201084	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:203195-203316	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:205434-205555	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:207676-207797	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:209919-210040	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:212162-212283	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:214404-214525	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:216643-216764	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:218884-219005	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:221124-221245	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:223366-223487	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr1_KZ208906v1_fix:225237-225359	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr2_KZ208908v1_alt:46313-46410	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr3_KN538364v1_fix:366631-366720	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr4_KQ983257v1_fix:107729-107849	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr4_KQ983257v1_fix:110290-110411	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr4_KQ983258v1_alt:107729-107849	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr4_KQ983258v1_alt:110290-110411	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr4_KV766193v1_alt:356812-356876	+	LSU-rRNA_Hsa
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr7_KZ208912v1_fix:73384-73497	+	LSU-rRNA_Hsa
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr8_KV880766v1_fix:110320-110407	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr8_KV880767v1_fix:204726-205061	+	LSU-rRNA_Hsa
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:826862-826952	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:1254792-1254843	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:2660516-2660629	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:3472148-3472218	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:4520508-4520577	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr8_KZ208915v1_fix:5516349-5516439	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr11_KZ559109v1_fix:236658-236768	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr12_KN538369v1_fix:306963-307004	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr12_KZ208918v1_alt:93059-93100	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr12_KZ559112v1_alt:126779-127043	-	LSU-rRNA_Hsa
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr12_KZ559112v1_alt:127229-127334	-	LSU-rRNA_Hsa
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr14_KZ208920v1_fix:459580-459702	+	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr16_KZ559113v1_fix:165599-165649	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr18_KQ090028v1_fix:222218-222261	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr22_KN196486v1_alt:19794-19846	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr22_KN196486v1_alt:33504-33556	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:27817-27869	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:41527-41579	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr22_KQ458388v1_alt:55235-55287	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr22_KQ759761v1_alt:11969-12021	-	5S
+WARNING	2022-11-11 14:56:31	IntervalList	Ignoring interval for unknown reference: chr22_KQ759761v1_alt:25638-25690	-	5S
+[Fri Nov 11 14:56:31 PST 2022] picard.analysis.CollectRnaSeqMetrics done. Elapsed time: 0.02 minutes.
+Runtime.totalMemory()=2075918336
+To get help, see http://broadinstitute.github.io/picard/index.html#GettingHelp
+Exception in thread "main" picard.PicardException: Sequence dictionaries differ in /scratch/users/sschulz/519234.RNA_Landau_PlateC_HEL_7C/RNA_Landau_PlateC_HEL_7C.Aligned.sortedByCoord.out.bam and /scratch/users/sschulz/DNARNA/ribosomal.interval_list
+	at picard.analysis.directed.RnaSeqMetricsCollector.makeOverlapDetector(RnaSeqMetricsCollector.java:76)
+	at picard.analysis.CollectRnaSeqMetrics.setup(CollectRnaSeqMetrics.java:146)
+	at picard.analysis.SinglePassSamProgram.makeItSo(SinglePassSamProgram.java:122)
+	at picard.analysis.SinglePassSamProgram.doWork(SinglePassSamProgram.java:77)
+	at picard.cmdline.CommandLineProgram.instanceMain(CommandLineProgram.java:208)
+	at picard.cmdline.PicardCommandLine.instanceMain(PicardCommandLine.java:95)
+	at picard.cmdline.PicardCommandLine.main(PicardCommandLine.java:105)
+Caused by: htsjdk.samtools.util.SequenceUtil$SequenceListsDifferException: Sequence dictionaries are not the same size (0, 3366)
+	at htsjdk.samtools.util.SequenceUtil.assertSequenceListsEqual(SequenceUtil.java:188)
+	at htsjdk.samtools.util.SequenceUtil.assertSequenceDictionariesEqual(SequenceUtil.java:271)
+	at htsjdk.samtools.util.SequenceUtil.assertSequenceDictionariesEqual(SequenceUtil.java:257)
+	at picard.analysis.directed.RnaSeqMetricsCollector.makeOverlapDetector(RnaSeqMetricsCollector.java:74)
+	... 6 more
+head: cannot open ‘BioSkryb_RNA_sc6.counts’ for reading: No such file or directory
+cp: cannot stat ‘*Metrics’: No such file or directory
+slurmstepd: error: Detected 3 oom-kill event(s) in StepId=519234.batch. Some of your processes may have been killed by the cgroup out-of-memory handler.

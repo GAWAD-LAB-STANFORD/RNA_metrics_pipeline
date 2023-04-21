@@ -1,0 +1,10 @@
+The following modules were not unloaded:
+  (Use "module --force purge" to unload all):
+
+  1) devel   2) math
+mkdir: missing operand
+Try 'mkdir --help' for more information.
+final directory is
+working directory is /scratch/users/sschulz/-b
+sbatch: error: Unable to open file /var/spool/slurmd/job494761/scripts/0_demultiplexer.sh
+sbatch: error: Unable to open file /var/spool/slurmd/job494761/submit_all.sh
